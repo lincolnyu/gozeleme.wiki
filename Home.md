@@ -4,4 +4,4 @@ Useful Links:
 
 [[Product Documentation]]
 
-[[User Manual|how to use]]
+[[User Manual|How to install and use Duplicate Files Finder]]
