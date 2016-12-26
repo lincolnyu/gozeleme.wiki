@@ -1,8 +1,8 @@
 # Information for Users and Testers
 
-* [[How to install and use Duplicate Files finder|How to use]]
+* [[How to install and use Duplicate Files finder]]
 
-* [[Common issues with installation|Installation Issues]]
+* [[Common issues with installation]]
 
 # Information for Developers
 
