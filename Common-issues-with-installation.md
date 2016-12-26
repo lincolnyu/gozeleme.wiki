@@ -1,0 +1,3 @@
+In rare cases, you may encounter the following issues when installing the ClickOnce software.
+
+* Error: Unable to install an application because an application with the same identity is already installed. [Solution here](https://social.msdn.microsoft.com/Forums/vstudio/en-US/d7d57446-f0b2-4b9e-96b8-966218306ddd/unable-to-install-an-application-because-an-application-with-the-same-identity-is-already-installed).
